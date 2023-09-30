@@ -8,5 +8,5 @@
 - PostgreSQL
 ## Hosting
 - Vercel for UI
-- AWS Elastic Beanstalk for API(?)
-- AWS RDS for Database
+- ~~AWS Elastic Beanstalk for API~~ Render for API
+- ~~AWS RDS for Database~~ Render for PostgreSQL
