@@ -1,25 +1,25 @@
 ## The main challenges:
-1. Hide Scrapper IP<br/>
-Need a way to hide the Scrapper API IP to avoid Google blocking the search request when uploading a file with high number of keywords
-2. Stream results as they are available<br/>
-The UI needs to show search results right when they are available
-3. Parse HTML document from Google search<br/>
-The API needs to have the functionality to parse the HTML document from the Google search response
-4. Handle file upload, parse, and validate CSV format<br/>
-The API needs to handle, parse, and validate the CSV format uploaded by the UI
+1. Hide Scrapper IP
+* Need a way to hide the Scrapper API IP to avoid Google blocking the search request when uploading a file with a high number of keywords
+2. Stream results as they are available
+* The UI needs to show search results right when they are available
+3. Parse HTML document from Google search
+* The API needs to have the functionality to parse the HTML document from the Google search response
+4. Handle file upload, parse, and validate CSV format
+* The API needs to handle, parse, and validate the CSV format uploaded by the UI
 
 ## Technical approaches
 1. Hide Scrapper IP<br/>
-Use a proxy pool for scrapping
+* Use a proxy pool for scrapping
 2. Stream results as they are available<br/>
-Use HTTP Stream
-Write the search result of a keyword as an object to a Node.js Writeable stream
+* Use HTTP Stream
+* Write the search result of a keyword as an object to a Node.js Writeable stream
 3. Parse HTML document from Google search<br/>
-Use a parser library
+* Use an HTML parser library
 4. Handle file upload, parse, and validate CSV format<br/>
-Use a CSV parser library
-Use Multer to handle file upload
-Use Form Data API on the UI
+* Use a CSV parser library
+* Use Multer to handle file upload
+* Use Form Data API on the UI
 
 ## References
 1. Hide Scrapper IP<br/>
