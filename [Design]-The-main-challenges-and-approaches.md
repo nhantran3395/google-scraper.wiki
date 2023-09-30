@@ -1,4 +1,4 @@
-## The main challenges:
+## The main challenges
 1. Hide Scrapper IP
 * Need a way to hide the Scrapper API IP to avoid Google blocking the search request when uploading a file with a high number of keywords
 2. Stream results as they are available
