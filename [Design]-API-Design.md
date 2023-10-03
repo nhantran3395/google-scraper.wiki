@@ -20,3 +20,28 @@ GET /keywords
 ```
 GET /keywords/:id
 ```
+## Scrape endpoints
+### Trigger a scrape run (API Server -> Serverless function)
+```
+POST /scrape
+```
+
+Request:
+```
+{
+> keywords: ["string"]
+}
+```
+### Report the status of a run (Serverless function -> API Server)
+```
+PUT /scrape/:name
+```
+
+Response:
+```
+{
+> ok: "true",
+> status: "finished" | "errored"
+> data: 
+}
+```
