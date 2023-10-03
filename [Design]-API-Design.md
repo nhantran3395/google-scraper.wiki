@@ -29,7 +29,7 @@ POST /scrape
 Request:
 ```
 {
-> keywords: ["string"]
+  keywords: ["string"]
 }
 ```
 ### Report the status of a run (Serverless function -> API Server)
@@ -40,8 +40,8 @@ PUT /scrape/:name
 Response:
 ```
 {
-> ok: "true",
-> status: "finished" | "errored"
-> data: 
+  ok: "true",
+  status: "finished" | "errored"
+  data: 
 }
 ```
