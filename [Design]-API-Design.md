@@ -23,7 +23,7 @@ GET /keywords/:id
 ## Scrape endpoints
 #### Trigger a scrape run (API Server -> Serverless function)
 ```
-POST /scrape
+POST /scrapes
 ```
 
 Request:
@@ -34,7 +34,7 @@ Request:
 ```
 #### Report the status of a run (Serverless function -> API Server)
 ```
-PUT /scrape/:name
+PUT /scrapes/:name
 ```
 
 Response:
