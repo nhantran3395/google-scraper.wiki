@@ -4,6 +4,7 @@
 ## API
 - Node.js v18
 - Express v4
+- Prisma
 ## Database
 - PostgreSQL
 ## Hosting
